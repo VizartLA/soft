@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta content="IE=edge" http-equiv="X-UA-Compatible">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Doc</title>
+  <link href="/css/style.min.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header__bg"></div>
+
+    <div class="header__top">
+        <div class="header__logo">
+            <img src="/images/header/logo.webp" alt="Логотип" class="header__logo-img">
+        </div>
+
+        <button class="header__burger" aria-label="Открыть меню" aria-expanded="false">
+            <span class="header__burger-box">
+                <span class="header__burger-inner"></span>
+            </span>
+        </button>
+
+        <nav class="header__nav">
+            <ul class="header__nav-list">
+                <li class="header__nav-item"><a href="#about" class="header__nav-link">О компании</a></li>
+                <li class="header__nav-item"><a href="#services" class="header__nav-link">Что мы делаем</a></li>
+                <li class="header__nav-item"><a href="#partners" class="header__nav-link">С кем сотрудничаем</a></li>
+                <li class="header__nav-item"><a href="#stages" class="header__nav-link">Этапы работы</a></li>
+                <li class="header__nav-item"><a href="#contacts" class="header__nav-link">Контакты</a></li>
+            </ul>
+            
+
+                <div class="header__contacts--mobile">
+
+                    <div class="header__item header__item--tel">
+                        
+
+                        <div class="header__container--tel">
+                             <span class="header__title--tel">Телефон:</span>
+                            <a href="tel:+79991234567" class="header__link">+7 (922) 133-33-38,</a>
+                            <a href="tel:+79991234567" class="header__link">+7 (343) 777-00-20</a>
+                        </div>
+                    </div>
+
+                    <div class="header__item header__container--mail">
+                        <span class="header__title--mail">Почта:</span>
+                        <a href="mailto:info@info.ru" class="header__link">info@info.ru</a>
+                    </div>
+
+                    <div class="header__social">
+                        <a href="#" class="header__social-link">
+                            <img class="header__social-icon" src="/images/footer/Telega.webp" alt="#">
+                        </a>
+
+                        <a href="#" class="header__social-link">
+                            <img class="header__social-icon" src="/images/footer/Whatc.webp" alt="#">
+                        </a>
+                    </div>
+                </div>
+        </nav>
+    </div>
+
+    <div class="header__decorative">
+        <div class="header__decorative-left-wrapper">
+            <span class="header__decorative-left">Екатеринбург, Россия</span>
+            <div class="header__decorative-left--container">
+                <span class="header__decorative-left">56,788164° с. ш.</span>
+                <span class="header__decorative-left">60,606673° в. д</span>
+            </div>
+        </div>
+        <div class="header__decorative-right-wrapper">
+            <span class="header__decorative-right">Время</span>
+            <div class="header__current-time" id="currentTime"></div>
+        </div>
+    </div>
+
+    <div class="header__main">
+        <div class="header__title">
+            <img src="/images/header/company-name.webp" alt="Название компании" class="header__title-img">
+            <h1 class="header__title-text">разработка программного обеспечения для вашего бизнеса</h1>
+        </div>
+
+        <h2 class="header__subtitle">Создаем IT-решения быстро, надежно и в срок <br>
+            <span class="header__subtitle-bottom">Индивидуальный подход к каждому проекту</span>
+        </h2>
+
+        <div class="header__arrows arrows"></div>
+    </div>
+</header><main>
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about__inner">
+                <div class="about__content">
+                    <h2 class="about__title">О компании</h2>
+                    <div class="about__text">
+                        <p class="about__paragraph">В SoftBMB мы создаем не просто код — <span
+                                class="about__paragraph--dec">мы создаем решения</span>, которые
+                            работают. Объединяя креативность, данные и глубокое понимание бизнес-процессов, мы
+                            превращаем гипотезы в рабочие продукты, требования — в доверие, а идеи — в масштабируемые
+                            технологии.</p>
+                        <p class="about__paragraph">Для нас разработка — это и наука, и искусство.
+                            Это точные расчеты архитектуры и интуитивное понимание потребностей пользователей. Это
+                            баланс между инновациями и надежностью, где каждая строка кода приближает вас к результату.
+                        </p>
+                        <p class="about__paragraph">Создать такую команду с нуля — годы проб и ошибок.
+                            Но с нами вы получаете готовую экспертизу: мы не просто пишем ПО, а становимся <span
+                                class="about__paragraph--dec">вашими
+                                партнерами</span>, для которых ваш успех — наш главный KPI.</p>
+                    </div>
+                </div>
+                <div class="about__image-wrapper">
+                    <img class="about__image" src="images/about/about-img.webp" alt="Наша команда" width="700"
+                        height="528">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="services-section" id="services"> 
+
+        <div id="services-particles"></div>
+
+        <div class="services__content">
+            <div class="container">
+                <h2 class="services__title">Что мы делаем</h2>
+                <div class="services__grid">
+                    <div class="services__item">
+                        <div class="services__card">
+                            <div class="services__number">1.</div>
+                            <h3 class="services__card-title">Веб-разработка</h3>
+                        </div>
+                        <ul class="services__subcategories">
+                            <li class="services__subcategory">Корпоративные сайты, интернет-магазины, веб-приложения.
+                            </li>
+                            <li class="services__subcategory">Технологии: React, Next,js, Node.js, Go, C#, Postgres,
+                                Docker</li>
+                        </ul>
+                    </div>
+                    <div class="services__item">
+                        <div class="services__card">
+                            <div class="services__number">2.</div>
+                            <h3 class="services__card-title">Мобильные приложения</h3>
+                        </div>
+                        <ul class="services__subcategories">
+                            <li class="services__subcategory">Кроссплатформенные и нативные решения (iOS, Android,
+                                Flutter).</li>
+
+                        </ul>
+                    </div>
+                    <div class="services__item">
+                        <div class="services__card">
+                            <div class="services__number">3.</div>
+                            <h3 class="services__card-title">Автоматизация бизнеса</h3>
+                        </div>
+                        <ul class="services__subcategories">
+                            <li class="services__subcategory">CRM, ERP-системы, BI-аналитика.</li>
+                        </ul>
+                    </div>
+                    <div class="services__item">
+                        <div class="services__card">
+                            <div class="services__number">4.</div>
+                            <h3 class="services__card-title">Облачное решение</h3>
+                        </div>
+                        <ul class="services__subcategories">
+                            <li class="services__subcategory">Разработка и интеграция SaaS-продуктов.
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="services__arrows arrows"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="partners"  id="partners">
+        <div class="container">
+            <h2 class="partners__title">С кем сотрудничаем</h2>
+
+            <div class="partners-slider">
+                <button class="partners-slider__btn partners-slider__btn--prev" aria-label="Предыдущий слайд">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+
+                <div class="partners-slider__container">
+                    <div class="partners-slider__track">
+                        <div class="partners-slider__slide">
+                            <img src="/images/slider/slide1.webp" alt="Партнёр 1">
+                        </div>
+                        <div class="partners-slider__slide">
+                            <img src="/images/slider/slide2.webp" alt="Партнёр 2">
+                        </div>
+                        <div class="partners-slider__slide">
+                            <img src="/images/slider/slide3.webp" alt="Партнёр 3">
+                        </div>
+                        <div class="partners-slider__slide">
+                            <img src="/images/slider/slide4.webp" alt="Партнёр 4">
+                        </div>
+                        <div class="partners-slider__slide">
+                            <img src="/images/slider/slide5.webp" alt="Партнёр 5">
+                        </div>
+                        <div class="partners-slider__slide">
+                            <img src="/images/slider/slide6.webp" alt="Партнёр 6">
+                        </div>
+                        <div class="partners-slider__slide">
+                            <img src="/images/slider/slide1.webp" alt="Партнёр 7">
+                        </div>
+                        <div class="partners-slider__slide">
+                            <img src="/images/slider/slide2.webp" alt="Партнёр 8">
+                        </div>
+                    </div>
+                </div>
+
+                <button class="partners-slider__btn partners-slider__btn--next" aria-label="Следующий слайд">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+
+                <div class="partners-slider__pagination"></div>
+            </div>
+
+            <div class="partners-slider__arrows arrows"></div>
+        </div>
+    </section>
+
+
+    <section class="stages-section" id="stages">
+
+        <div id="stages-particles"></div>
+
+        <div class="stages__content">
+            <div class="container">
+                <h2 class="stages__title">Этапы работы</h2>
+                <div class="stages__grid">
+                    <div class="stages__item">
+                        <div class="stages__card">
+                            <div class="stages__number">1.</div>
+                            <h3 class="stages__card-title">Анализ</h3>
+                        </div>
+                        <ul class="stages__subcategories">
+                            <li class="stages__subcategory">Обсуждаем задачу, исследуем рынок.</li>
+                        </ul>
+                    </div>
+                    <div class="stages__item">
+                        <div class="stages__card">
+                            <div class="stages__number">2.</div>
+                            <h3 class="stages__card-title">Прототип</h3>
+                        </div>
+                        <ul class="stages__subcategories">
+                            <li class="stages__subcategory">Создаем MVP и тестируем идею.</li>
+                        </ul>
+                    </div>
+                    <div class="stages__item">
+                        <div class="stages__card">
+                            <div class="stages__number">3.</div>
+                            <h3 class="stages__card-title">Разработка</h3>
+                        </div>
+                        <ul class="stages__subcategories">
+                            <li class="stages__subcategory">Пишем код, проводим код-ревью.</li>
+                        </ul>
+                    </div>
+                    <div class="stages__item">
+                        <div class="stages__card">
+                            <div class="stages__number">4.</div>
+                            <h3 class="stages__card-title">Тестирование</h3>
+                        </div>
+                        <ul class="stages__subcategories">
+                            <li class="stages__subcategory">Проверяем на всех устройствах.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="stages__item">
+                        <div class="stages__card">
+                            <div class="stages__number">5.</div>
+                            <h3 class="stages__card-title">Запуск</h3>
+                        </div>
+                        <ul class="stages__subcategories">
+                            <li class="stages__subcategory">Внедряем и обучаем сотрудников.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="stages__item">
+                        <div class="stages__card">
+                            <div class="stages__number">6.</div>
+                            <h3 class="stages__card-title">Поддержка</h3>
+                        </div>
+                        <ul class="stages__subcategories">
+                            <li class="stages__subcategory">Мониторинг и доработки.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="stages__arrows arrows"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="help-section" >
+        <div class="container">
+            <h2 class="help-section__title">ЧЕМ МЫ МОЖЕМ ВАМ ПОМОЧЬ?</h2>
+
+            <form class="help-form" id="helpForm">
+                <div class="help-form__row">
+                    <div class="help-form__field help-form__field--name">
+                        <input type="text" class="help-form__input" placeholder="ВАШЕ ИМЯ" required>
+                    </div>
+
+                    <div class="help-form__field help-form__field--phone">
+                        <input type="tel" class="help-form__input" placeholder="ВАШ ТЕЛЕФОН" required>
+                    </div>
+
+                    <button type="submit" class="help-form__submit">
+                        <span class="help-form__submit-text">ОТПРАВИТЬ</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Модальное окно -->
+        <div class="modal modal--result" id="resultModal">
+            <div class="modal__overlay js-modal-overlay"></div>
+            <div class="modal__container">
+                <div class="modal__content">
+                    <button class="modal__close js-modal-close">
+                        <svg class="modal__close-icon" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                            <path d="M13 1L1 13M1 1L13 13" stroke="#6B7280" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </button>
+
+                    <div class="modal__icon">
+                        <svg class="modal__icon-svg" width="48" height="48" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z"
+                                fill="#4BB543" />
+                            <path d="M8 12L11 15L16 9" stroke="white" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+
+                    <h3 class="modal__heading">Успешно!</h3>
+                    <p class="modal__message">Сообщение отправлено успешно!</p>
+
+                    <div class="modal__footer">
+                        <button class="modal__button js-modal-button">Понятно</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+</main>
+<footer class="footer">
+    <div class="footer__container">
+        <div class="footer__grid">
+
+            <div class="footer__left footer__left--container">
+
+                <div class="footer__contacts" id="contacts">
+                    <h3 href="" class="footer__title">Контакты</h3>
+
+                    <div class="footer__item">
+                        <img class="footer__icon" src="/images/footer/loc.webp" alt="#">
+                        <span class="footer__text">620085, Свердловская обл., Екатеринбург,<br> ул. 8 Марта, стр 207,
+                            офис 46</span>
+                    </div>
+
+                    <div class="footer__item footer__item--tel">
+                        <img class="footer__icon" src="/images/footer/phone.webp" alt="#">
+
+                        <div class="footer__container--tel">
+                            <span class="footer__title--tel">Телефон:</span>
+                            <a href="tel:+79991234567" class="footer__link">+7 (922) 133-33-38,</a>
+                            <a href="tel:+79991234567" class="footer__link">+7 (343) 777-00-20</a>
+                        </div>
+                    </div>
+
+                    <div class="footer__item">
+                        <img class="footer__icon" src="/images/footer/mail.webp" alt="#">
+                        <a href="mailto:info@info.ru" class="footer__link">info@info.ru</a>
+                    </div>
+
+                    <button class="footer__button callback-btn" id="callbackBtn">Обратный звонок</button>
+                </div>
+
+                <div class="callback-modal" id="callbackModal">
+                    <div class="callback-modal__overlay"></div>
+                    <div class="callback-modal__content">
+                        <button class="callback-modal__close">&times;</button>
+                        <h3 class="callback-modal__title">Заказать звонок</h3>
+                        <form class="callback-form">
+                            <div class="callback-form__group">
+                                <input type="text" class="callback-form__input" placeholder="Ваше имя" required>
+                            </div>
+                            <div class="callback-form__group">
+                                <input type="tel" class="callback-form__input" placeholder="Ваш телефон" required>
+                            </div>
+                            <button type="submit" class="callback-form__submit">Перезвоните мне</button>
+                        </form>
+                    </div>
+                </div>
+
+
+                <div class="footer__aside">
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link">
+                            <img class="footer__social-icon" src="/images/footer/Telega.webp" alt="#">
+                        </a>
+
+                        <a href="#" class="footer__social-link">
+                            <img class="footer__social-icon" src="/images/footer/Whatc.webp" alt="#">
+                        </a>
+                    </div>
+
+                    <nav class="footer__nav">
+                        <a href="#about" class="footer__nav-link">О компании</a>
+                        <a href="#services" class="footer__nav-link">Что мы делаем</a>
+                        <a href="#partners" class="footer__nav-link">С кем сотрудничаем</a>
+                        <a href="#stages" class="footer__nav-link">Этапы работы</a>
+                        <a href="#contacts" class="footer__nav-link">Контакты</a>
+                    </nav>
+                </div>
+            </div>
+
+
+            <div class="footer__map footer__right--container" id="yandex-map">
+            </div>
+        </div>
+    </div>
+</footer><script src="https://cdn.jsdelivr.net/npm/tsparticles-slim"></script>
+<script src="/js/main.min.js"></script>
+
+</body>
+
+</html>
